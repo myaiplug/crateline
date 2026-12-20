@@ -44,8 +44,8 @@ export function HowItWorks() {
               <div className="mb-1 text-xs font-bold uppercase tracking-wider text-crate-600">
                 Step {i + 1}
               </div>
-              <h3 className="text-lg font-semibold text-crate-950">{s.title}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-ink-800/70">{s.desc}</p>
+              <h3 className={"text-lg font-semibold text-crate-950"}>{s.title}</h3>
+              <p className={"mt-1.5 text-sm leading-relaxed text-ink-800/70"}>{s.desc}</p>
             </div>
           ))}
         </div>
