@@ -1,41 +1,39 @@
 # Crateline — Louisville Moving Tote Rentals
 
-Industrial-strength interlocking moving crates delivered to your Louisville door.
+Industrial-strength interlocking moving crates delivered to your Louisville door. Skip the cardboard.
 
-## Features
+**Live site (after enabling Pages):** https://myaiplug.github.io/crateline/
 
-- Live tote estimator with transparent pricing
-- Package selection (Studio / 1BR / 2–3BR)
-- ZIP zone checker (Core Zone free delivery)
-- Quote capture with localStorage persistence
-- Fully responsive, production-ready UI
-- Static export ready (`output: "export"`)
+## Features (fully functional)
+
+- Live tote estimator (totes, weeks, ozone, smoke-free bay, dollies)
+- Ready packages (Studio / 1BR / 2–3BR)
+- ZIP zone checker (Louisville + Southern Indiana Core Zone)
+- Quote modal with localStorage persistence
+- Hospital-grade sanitization + ozone messaging
+- Responsive premium design
 
 ## Stack
 
-- Next.js 15 (App Router)
-- TypeScript
-- Tailwind CSS
-- Lucide icons
+Next.js 15 · TypeScript · Tailwind CSS · Lucide
 
-## Run locally
+## Local development
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Build static
-
-```bash
-npm run build
-# output in /out
-```
-
 ## Deploy
 
-Connect to Vercel / Netlify / GitHub Pages.
+GitHub Actions workflow is configured for GitHub Pages (static export).
+
+1. Repo Settings → Pages → Source: **GitHub Actions**
+2. Push to `main` or run the workflow manually
+3. Site will be at `https://myaiplug.github.io/crateline/`
+
+Alternatively, connect the repo to Vercel for the best Next.js experience (no basePath needed).
 
 ---
 
-Built for Louisville movers. Skip the boxes.
+Built for Louisville movers.
